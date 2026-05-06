@@ -1,0 +1,37 @@
+{
+  "name": "Arcadia Botanicals Brand Book",
+  "client": "Arcadia Botanicals Pvt. Ltd.",
+  "slug": "demo-project",
+  "description": "Complete brand identity system including print collateral, brochure design, and stationery suite.",
+  "status": "In Review",
+  "created": "2026-04-15",
+  "updated": "2026-05-01",
+  "files": [
+    {
+      "name": "Brochure_v2.pdf",
+      "type": "pdf",
+      "label": "Version 2 — Revised Brochure",
+      "date": "2026-05-01",
+      "note": "Revised layout with updated typography. Please review pages 4–6."
+    },
+    {
+      "name": "Cover_mockup.png",
+      "type": "image",
+      "label": "Cover Mockup",
+      "date": "2026-04-28",
+      "note": "Final cover artwork in situ mockup."
+    }
+  ],
+  "changelog": [
+    {
+      "label": "Version 2 uploaded",
+      "date": "2026-05-01",
+      "note": "Revised layout based on client feedback from April 28th call."
+    },
+    {
+      "label": "Version 1 uploaded",
+      "date": "2026-04-15",
+      "note": "First draft shared for initial review."
+    }
+  ]
+}

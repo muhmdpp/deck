@@ -1,0 +1,65 @@
+{
+  "name": "Sponsorship Brochure-CUSAT",
+  "client": "CUSAT",
+  "slug": "sponsorship-brochure-cusat",
+  "description": "Anchorage-Sponsorship Brochure-CUSAT",
+  "status": "In Progress",
+  "created": "2026-05-06",
+  "updated": "2026-05-06",
+  "files": [
+    {
+      "name": "1.jpg",
+      "type": "image",
+      "label": "Brochure Cover",
+      "date": "2026-05-06",
+      "note": "Main sponsorship brochure cover design."
+    },
+    {
+      "name": "2.jpg",
+      "type": "image",
+      "label": "Department of Ship Technology",
+      "date": "2026-05-06",
+      "note": "Information about DOST (Pioneers in Naval Architecture)."
+    },{
+      "name": "3.jpg",
+      "type": "image",
+      "label": "Navigator's Note",
+      "date": "2026-05-06",
+      "note": "Note from Prof. Dr. A. Mathiazhagan, Head of Department."
+    },
+    {
+      "name": "4.jpg",
+      "type": "image",
+      "label": "Anchorage 2026 Introduction",
+      "date": "2026-05-06",
+      "note": "Introduction to the event theme: Reimagining the Possibilities."
+    },
+     {
+      "name": "5.jpg",
+      "type": "image",
+      "label": "Anchorage 2026 Introduction",
+      "date": "2026-05-06",
+      "note": "Introduction to the event theme: Reimagining the Possibilities."
+    },
+    
+    {
+      "name": "6.jpg",
+      "type": "image",
+      "label": "Why Sponsor Anchorage 2026",
+      "date": "2026-05-06",
+      "note": "Sponsorship benefits and value proposition."
+    }
+  ],
+  "changelog": [
+    {
+      "label": "Brochure pages added",
+      "date": "2026-05-06",
+      "note": "First draft of the sponsorship brochure pages uploaded for review."
+    },
+    {
+      "label": "Project Kickoff",
+      "date": "2026-05-06",
+      "note": "Initial project scope defined and approved."
+    }
+  ]
+}
